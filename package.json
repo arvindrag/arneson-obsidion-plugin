@@ -6,7 +6,8 @@
   "private": true,
   "scripts": {
     "dev": "node esbuild.config.mjs",
-    "build": "tsc -noEmit -skipLibCheck && node esbuild.config.mjs production"
+    "build": "tsc -noEmit -skipLibCheck && node esbuild.config.mjs production",
+    "test": "node -e \"process.env.NODE_PATH=process.cwd()+'/node_modules';require('module')._initPaths();require('./test.js')\""
   },
   "devDependencies": {
     "@types/node": "^20.11.0",
